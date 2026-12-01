@@ -6,7 +6,7 @@ COPY *.go .
 COPY *ping .
 RUN go build .
 
-FROM alpine:edge@sha256:115729ec5cb049ba6359c3ab005ac742012d92bbaa5b8bc1a878f1e8f62c0cb8
+FROM alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83
 RUN mkdir -p /usr/app/src
 WORKDIR /usr/src/app
 COPY --from=build /app/tcping .
